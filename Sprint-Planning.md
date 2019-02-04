@@ -1,4 +1,6 @@
-**Type of Game**: Shooting platform game
+**Type of Game**: 
+
+Shooting platform game
 
 **Roles**
 
