@@ -1,6 +1,6 @@
-Type of Game: Shooting platform game
+**Type of Game**: Shooting platform game
 
-Roles
+**Roles**
 
 Product Owner - Owen
 
@@ -12,7 +12,7 @@ Dev Team:
 
 -Designer: Odosa and Artem
 
-Product
+**Product**
 
 -Website and a game.
 
