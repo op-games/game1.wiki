@@ -1,6 +1,6 @@
 **Type of Game**: 
 
-Shooting platform game
+Shooting platform game and endless runner game
 
 **Roles**
 
