@@ -1,1 +1,1 @@
-Welcome to the game1 wiki!
+Welcome, in this Wiki you will be able to find our progress for the first game Op Games has produced.
