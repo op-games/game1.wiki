@@ -1,1 +1,6 @@
-Welcome, in this Wiki you will be able to find our progress for the first game Op Games has produced.
+### MEGAMAN GO! Wiki Home Page
+
+
+![](https://github.com/op-games/game1/blob/master/Megaman.png)
+
+
